@@ -1,0 +1,14 @@
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\bin\Debug\net8.0\TuringMachineEmulator.exe
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\bin\Debug\net8.0\TuringMachineEmulator.deps.json
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\bin\Debug\net8.0\TuringMachineEmulator.runtimeconfig.json
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\bin\Debug\net8.0\TuringMachineEmulator.dll
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\bin\Debug\net8.0\TuringMachineEmulator.pdb
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\TuringMachineEmulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\TuringMachineEmulator.AssemblyInfoInputs.cache
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\TuringMachineEmulator.AssemblyInfo.cs
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\TuringMachineEmulator.csproj.CoreCompileInputs.cache
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\TuringMachineEmulator.dll
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\refint\TuringMachineEmulator.dll
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\TuringMachineEmulator.pdb
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\TuringMachineEmulator.genruntimeconfig.cache
+C:\Users\karga\source\repos\TuringMachineEmulator\TuringMachineEmulator\obj\Debug\net8.0\ref\TuringMachineEmulator.dll
